@@ -1,0 +1,20 @@
+name = "OAuthClient"
+uuid = "a5a0537f-d716-4adc-8f4c-73d87e6341d3"
+version = "0.1.0"
+authors = ["bad-antics"]
+
+[deps]
+Base64 = "2a0f44e3-6c83-55bd-87e4-b1978d98bd5f"
+JSON3 = "0f8b85d8-7281-11e9-16c2-39a750bddbf1"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
+
+[compat]
+julia = "1.6"
+JSON3 = "1.13"
